@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+safesignal.sqlite3
+.env
+.secret_key
